@@ -39,8 +39,10 @@ window.CAN2CURB = {
   }
 
   /* Stripe Payment Links live directly in the button hrefs on the pricing page
-     and homepage (search the HTML for "buy.stripe.com"). They are Stripe TEST links.
-     TODO(Doug): before launch, swap those hrefs for the LIVE Stripe links. */
+     and homepage (search the HTML for "buy.stripe.com"). The Curbside and
+     Curbside + Clean subscription links are LIVE.
+     TODO(Doug): the "Book a Pickup" (Excess Removal) button is still a Stripe
+     TEST link — swap it for the LIVE link once that product exists. */
 };
 
 (function () {
