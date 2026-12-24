@@ -19,7 +19,7 @@
     STRIPE_LINK_CURBSIDE_CLEAN: "https://buy.stripe.com/aFa4gtd137xD8mU5gVebu01", // Curbside + Clean $69/mo (LIVE)
 
     /* --- Meta (Facebook) Pixel ------------------------------------------- */
-    META_PIXEL_ID: "",            // TODO(Doug): your Meta Pixel ID (digits only, e.g. "123456789012345")
+    META_PIXEL_ID: "1536506428365484",            // Meta (Facebook) Pixel ID
 
     /* --- Service area: first 3 characters (FSA) of postal codes we serve - */
     /* TODO(Doug): confirm/adjust. SW Edmonton — Magrath, Windermere, Terwillegar + nearby. */
